@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="x">
+            <h1>Dolce</h1>
+            <p>Haute pâtisserie artisanale &amp; créations gourmandes</p>
+            <nav>
+                <a href="#menu">Menu</a>
+                <a href="#panier">Panier (<span class="nombre">0</span>)</a>
+                <a href="#formulaire">Commander</a>
+                <a href="#apropos">À propos</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <section class="menu" id="menu">
+    <h2>Menu</h2>
+    <nav class="o">
+      <a href="cupcake.html" target="ifr">Nos cupcakes</a>
+      <a href="donut.html" target="ifr">Nos donuts</a>
+      <a href="cookies.html" target="ifr">Nos cookies</a>
+    </nav>
+    <iframe src="cupcake.html" name="ifr" title="Nos produits"></iframe>
+    <a href="#panier" class="bouton">Voir le panier (<span class="nombre">0</span>)</a>
+  </section>
+
+  <section class="commande" id="commande">
+    <div class="panier" id="panier">
+      <h2>Votre panier</h2>
+      <p id="vide">Votre panier est vide.</p>
+      <ul id="articles"></ul>
+      <p class="total">Total : <span id="total">0.000 DT</span></p>
+      <input type="button" value="Vider le panier" id="btnVider" class="bouton">
+    </div>
+
+    <form id="formulaire">
+      <h2>Passez votre commande ;)</h2>
+      <div class="champ">
+  <label for="n">Nom</label>
+  <input type="text" id="n" name="nom" required>
+</div>
+<div class="champ">
+  <label for="p">Prénom</label>
+  <input type="text" id="p" name="prenom" required>
+</div>
+<div class="champ">
+  <label for="num">Numéro</label>
+  <input type="tel" id="num" name="numero" required>
+</div>
+<div class="champ">
+  <label for="prix">Total à payer</label>
+  <input type="text" id="prix" name="prix" readonly>
+</div>
+<div class="champ large">
+  <label for="adr">Adresse</label>
+  <input type="text" id="adr" name="adresse" required>
+</div>
+<div class="choix large">
+  <label><input type="radio" name="lieu" value="chez-nous" required> Chez nous</label>
+  <label><input type="radio" name="lieu" value="emporter" required> À emporter</label>
+</div>
+      <input type="submit" value="Commander" class="bouton">
+      <p id="message" class="large"></p>
+    </form>
+  </section>
+   <section class="apropos" id="apropos">
+    <img src="img5.jpg" >
+    <div>
+      <h2>À propos</h2>
+      <p>Chez Dolce, nous préparons des cupcakes, des donuts et des cookies de façon artisanale. Dégustez-les chez nous ou emportez-les.</p>
+      <a href="#menu" class="bouton">Voir le menu</a>
+    </div>
+  </section>
+
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p>Adresse : dolce@gmail.com</p>
+    <p>Téléphone :0000000</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

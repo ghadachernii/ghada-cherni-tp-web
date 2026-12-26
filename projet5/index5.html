@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pierre – Feuille – Ciseaux</h1>
+        <p>Le premier à 5 points gagne la partie.</p>
+    </header>
+
+    <main>
+        <section class="scores">
+            <div>
+                <h2>Joueur</h2>
+                <p id="scoreJoueur" class="score">0</p>
+            </div>
+            <div>
+                <h2>Ordinateur</h2>
+                <p id="scoreOrdinateur" class="score">0</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Votre choix</h2>
+            <input type="image" src="img1.jpg" alt="Pierre" title="Pierre" class="choix" data-choix="Pierre">
+            <input type="image" src="img2.jpg" alt="Feuille" title="Feuille" class="choix" data-choix="Feuille">
+            <input type="image" src="img3.jpg" alt="Ciseaux" title="Ciseaux" class="choix" data-choix="Ciseaux">
+        </section>
+
+        <section>
+            <div class="duel">
+                <span id="mainJoueur" class="main">?</span>
+                <span>contre</span>
+                <span id="mainOrdinateur" class="main">?</span>
+            </div>
+            <p id="resultat">Faites votre choix pour commencer.</p>
+            <input type="button" value="Rejouer / Réinitialiser" id="btnRejouer">
+        </section>
+
+        <section>
+            <h2>Historique</h2>
+            <ol id="historique"></ol>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
